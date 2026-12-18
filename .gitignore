@@ -1,0 +1,38 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.sqlite3
+db.sqlite3-journal
+
+# Environment & secrets
+.env
+.env.local
+.env.production
+
+# Media, logs & generated model binaries
+media/uploads/*
+!media/uploads/.gitkeep
+media/reports/*
+!media/reports/.gitkeep
+media/models/*
+!media/models/.gitkeep
+media/login_uploads/*
+!media/login_uploads/.gitkeep
+logs/*.log
+!logs/.gitkeep
+
+# Static collected files
+staticfiles/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.ipynb_checkpoints/

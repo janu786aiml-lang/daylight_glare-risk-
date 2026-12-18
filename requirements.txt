@@ -1,0 +1,16 @@
+Django>=5.1,<6.0
+python-dotenv>=1.0.1
+requests>=2.32.0
+numpy>=2.1.0
+pandas>=2.2.0
+pvlib>=0.11.0
+scipy>=1.14.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+opencv-python-headless>=4.10.0
+reportlab>=4.2.0
+Pillow>=11.0.0
+psycopg[binary]>=3.2.0
+pytz>=2024.1
+gunicorn>=23.0.0
+whitenoise>=6.8.0
